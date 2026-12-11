@@ -1,0 +1,28 @@
+name: update-sources
+
+on:
+  schedule:
+    - cron: "0 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: |
+          python crawl_multi.py --site au325  --pages 1-5 --delay 0.5 || true
+          python crawl_multi.py --site ibaotv --pages 1-5 --delay 0.5 || true
+      - run: python build_static.py --data out --docs docs
+      - run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add out docs
+          if git diff --cached --quiet; then echo "no changes"; else
+            git commit -m "update sources $(date -u +%F)"; git push; fi
