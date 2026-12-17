@@ -1,28 +1,37 @@
 [
   {
-    "title": "《鬼影战士 / Ghost Soldier》",
+    "title": "《沙丘 / Dune》",
     "sources": [
       {
         "line": "0",
         "episodes": [
           {
             "name": "第0集",
-            "url": "https://vip.dytt-network.com/20261209/43523_59b6b458/index.m3u8"
+            "url": "https://hd.kuktxu.com/play/6dB6Qkd7/index.m3u8"
+          }
+        ]
+      },
+      {
+        "line": "1",
+        "episodes": [
+          {
+            "name": "第0集",
+            "url": "https://svip.xgplay17.com/2025-12-11/11100_0CtrOkabEHsO8kOFKp/index.m3u8"
           }
         ]
       }
     ],
-    "url": "https://au325.com/Movie/dzp/guiyingzhanshi/"
+    "url": "https://au325.com/Movie/khp/shaqiu/"
   },
   {
-    "title": "《异人之下2024》",
+    "title": "《沙丘2 / Dune: Part Two》",
     "sources": [
       {
         "line": "1",
         "episodes": [
           {
             "name": "第0集",
-            "url": "https://play.ly166.com:65/videos/20250119/678c67a21672d95e8355ba46/574258/index.m3u8"
+            "url": "https://bfikuncdn.com/20240406/saKksfwp/index.m3u8"
           }
         ]
       },
@@ -31,22 +40,26 @@
         "episodes": [
           {
             "name": "第0集",
-            "url": "https://hd.kuktxu.com/play/DdwB5WXb/index.m3u8"
+            "url": "https://hd.kuktxu.com/play/Yer3Xrka/index.m3u8"
+          },
+          {
+            "name": "第1集",
+            "url": "https://hd.kuktxu.com/play/9aAVAz1b/index.m3u8"
           }
         ]
       }
     ],
-    "url": "https://au325.com/Movie/dzp/yirenzhixia2024/"
+    "url": "https://au325.com/Movie/dzp/shaqiu2/"
   },
   {
-    "title": "《分娩监禁 / Confinement》",
+    "title": "《沙丘2021 / Dune》",
     "sources": [
       {
         "line": "1",
         "episodes": [
           {
             "name": "第0集",
-            "url": "https://hd.kuktxu.com/play/bDk8v4Aa/index.m3u8"
+            "url": "https://bfikuncdn.com/20221105/BgynP5Gg/index.m3u8"
           }
         ]
       },
@@ -55,22 +68,26 @@
         "episodes": [
           {
             "name": "第0集",
-            "url": "https://play.dyttzyv.com/20261208/36304_5dbafbb2/index.m3u8"
+            "url": "https://hd.kuktxu.com/play/6dBrkgQd/index.m3u8"
+          },
+          {
+            "name": "第1集",
+            "url": "https://hd.kuktxu.com/play/7ax6KQEd/index.m3u8"
           }
         ]
       }
     ],
-    "url": "https://au325.com/Movie/kbp/fenmianjianjin/"
+    "url": "https://au325.com/Movie/khp/shaqiu2021/"
   },
   {
-    "title": "《特殊家世 / Etwas ganz Besonderes》",
+    "title": "《公元元年 / Zero A.D.: The Birth of Christ》",
     "sources": [
       {
         "line": "1",
         "episodes": [
           {
             "name": "第0集",
-            "url": "https://play.ly166.com:65/videos/20261205/6b137f06fc050207353dc784/ddda23/index.m3u8"
+            "url": "https://hd.kuktxu.com/play/aOY5gjNd/index.m3u8"
           }
         ]
       },
@@ -79,22 +96,85 @@
         "episodes": [
           {
             "name": "第0集",
-            "url": "https://svip.xgplay20.com/2026-12-05/56303_PZ4GBktQxwWA251Rb8/index.m3u8"
+            "url": "https://vip.dytt-network.com/20261216/43596_95786954/index.m3u8"
           }
         ]
       }
     ],
-    "url": "https://au325.com/Movie/jqp/teshujiashi/"
+    "url": "https://au325.com/Movie/jqp/gongyuanyuannian/"
   },
   {
-    "title": "《不择手段 / By Any Means》",
+    "title": "《复仇者联盟5 / Avengers: Doomsday》",
+    "sources": [
+      {
+        "line": "0",
+        "episodes": [
+          {
+            "name": "第0集",
+            "url": "https://bfikuncdn.com/20261217/1FHXjbl1/index.m3u8"
+          }
+        ]
+      },
+      {
+        "line": "1",
+        "episodes": [
+          {
+            "name": "第0集",
+            "url": "https://hd.kuktxu.com/play/aAD96kBe/index.m3u8"
+          }
+        ]
+      }
+    ],
+    "url": "https://au325.com/Movie/khp/fuchouzhelianmeng5/"
+  },
+  {
+    "title": "《我们不是什么 / 我們不是什麼》",
+    "sources": [
+      {
+        "line": "0",
+        "episodes": [
+          {
+            "name": "第0集",
+            "url": "https://play.dyttzyv.com/20261217/37020_758206fb/index.m3u8"
+          }
+        ]
+      }
+    ],
+    "url": "https://au325.com/Movie/jqp/womenbushishime/"
+  },
+  {
+    "title": "《新娘们 / Brides》",
+    "sources": [
+      {
+        "line": "0",
+        "episodes": [
+          {
+            "name": "第0集",
+            "url": "https://bfikuncdn.com/20261214/SbhoG82j/index.m3u8"
+          }
+        ]
+      },
+      {
+        "line": "1",
+        "episodes": [
+          {
+            "name": "第0集",
+            "url": "https://hd.kuktxu.com/play/dL98874e/index.m3u8"
+          }
+        ]
+      }
+    ],
+    "url": "https://au325.com/Movie/jqp/xinniangmen/"
+  },
+  {
+    "title": "《维多利亚时代的精神病人 / Victorian Psycho》",
     "sources": [
       {
         "line": "1",
         "episodes": [
           {
             "name": "第0集",
-            "url": "https://play.ly166.com:65/videos/20261113/6af696bf475251072c4bd205/25dd94/index.m3u8"
+            "url": "https://bfikuncdn.com/20261215/1XiRqgJd/index.m3u8"
           }
         ]
       },
@@ -103,52 +183,37 @@
         "episodes": [
           {
             "name": "第0集",
-            "url": "https://hd.kuktxu.com/play/aQWNgJLd/index.m3u8"
+            "url": "https://hd.kuktxu.com/play/elYMRVMa/index.m3u8"
           }
         ]
       }
     ],
-    "url": "https://au325.com/Movie/dzp/buzeshouduan/"
+    "url": "https://au325.com/Movie/kbp/weiduoliyashidaidejingshenbingren/"
   },
   {
-    "title": "《克拉拉与太阳 / Klara and the Sun》",
+    "title": "《我们不是陌生人 / We Are All Strangers》",
     "sources": [
       {
         "line": "0",
         "episodes": [
           {
             "name": "第0集",
-            "url": "https://play.dyttzyv.com/20261208/36307_8fc133b1/index.m3u8"
+            "url": "https://play.dyttzyv.com/20261217/37023_5b629f02/index.m3u8"
           }
         ]
       }
     ],
-    "url": "https://au325.com/Movie/khp/kelalayutaiyang/"
+    "url": "https://au325.com/Movie/jqp/womenbushimoshengren/"
   },
   {
-    "title": "《芬恩奇遇记 / Finn on the Fly》",
-    "sources": [
-      {
-        "line": "0",
-        "episodes": [
-          {
-            "name": "第0集",
-            "url": "https://play.dyttzyv.com/20261208/36308_c12080d6/index.m3u8"
-          }
-        ]
-      }
-    ],
-    "url": "https://au325.com/Movie/xjp/fenenqiyuji/"
-  },
-  {
-    "title": "《盛唐无邪》",
+    "title": "《纸老虎 / Paper Tiger》",
     "sources": [
       {
         "line": "1",
         "episodes": [
           {
             "name": "第0集",
-            "url": "https://play.ly166.com:65/videos/20261203/6b10ebfa06206cf1f5d35d01/8e0e12/index.m3u8"
+            "url": "https://bfikuncdn.com/20261215/VHdcEclf/index.m3u8"
           }
         ]
       },
@@ -157,22 +222,22 @@
         "episodes": [
           {
             "name": "第0集",
-            "url": "https://hd.kuktxu.com/play/eERKkvKa/index.m3u8"
+            "url": "https://hd.kuktxu.com/play/bYElvo0b/index.m3u8"
           }
         ]
       }
     ],
-    "url": "https://au325.com/Movie/jqp/shengtangwuxie/"
+    "url": "https://au325.com/Movie/jsp/zhilaohu/"
   },
   {
-    "title": "《日食时分见你 / Hẹn Em Ngày Nhật Thực》",
+    "title": "《放荡的告白 / Dirty Confexxions》",
     "sources": [
       {
         "line": "1",
         "episodes": [
           {
             "name": "第0集",
-            "url": "https://hd.kuktxu.com/play/aM8ElPme/index.m3u8"
+            "url": "https://hd.kuktxu.com/play/dR65O60d/index.m3u8"
           }
         ]
       },
@@ -181,22 +246,22 @@
         "episodes": [
           {
             "name": "第0集",
-            "url": "https://play.dyttzyv.com/20261208/36316_1abdd136/index.m3u8"
+            "url": "https://play.dyttzyv.com/20261217/37028_fd9b2922/index.m3u8"
           }
         ]
       }
     ],
-    "url": "https://au325.com/Movie/aqp/rishishifenjianni/"
+    "url": "https://au325.com/Movie/jqp/fangdangdegaobai/"
   },
   {
-    "title": "《不惜一切代价 / Ceux qui comptent》",
+    "title": "《被遗忘的树之歌 / Songs of Forgotten Trees》",
     "sources": [
       {
         "line": "1",
         "episodes": [
           {
             "name": "第0集",
-            "url": "https://hd.kuktxu.com/play/aM877nPe/index.m3u8"
+            "url": "https://hd.kuktxu.com/play/e1wBW9qb/index.m3u8"
           }
         ]
       },
@@ -205,37 +270,52 @@
         "episodes": [
           {
             "name": "第0集",
-            "url": "https://play.dyttzyv.com/20261208/36317_74b7b433/index.m3u8"
+            "url": "https://play.dyttzyv.com/20261217/37029_88927abd/index.m3u8"
           }
         ]
       }
     ],
-    "url": "https://au325.com/Movie/xjp/buxiyiqiedaijia/"
+    "url": "https://au325.com/Movie/jqp/beiyiwangdeshuzhige/"
   },
   {
-    "title": "《狂人日记 / 狂人日記》",
+    "title": "《外卖员巨星梦 / Confia - Sonho de Cria》",
     "sources": [
       {
         "line": "0",
         "episodes": [
           {
             "name": "第0集",
-            "url": "https://play.dyttzyv.com/20261208/36314_e1965c25/index.m3u8"
+            "url": "https://play.dyttzyv.com/20261217/37026_9674cb4c/index.m3u8"
           }
         ]
       }
     ],
-    "url": "https://au325.com/Movie/jqp/kuangrenriji/"
+    "url": "https://au325.com/Movie/xjp/waimaiyuanjuxingmeng/"
   },
   {
-    "title": "《猎毒风暴2》",
+    "title": "《白鹭鸶其实是黑色怪物 / 白鷺鷥其實是黑色怪物》",
+    "sources": [
+      {
+        "line": "0",
+        "episodes": [
+          {
+            "name": "第0集",
+            "url": "https://play.dyttzyv.com/20261217/37031_f863c1c3/index.m3u8"
+          }
+        ]
+      }
+    ],
+    "url": "https://au325.com/Movie/jqp/bailusiqishishiheiseguaiwu/"
+  },
+  {
+    "title": "《又一个灾难级假期 / Another Disaster Holiday》",
     "sources": [
       {
         "line": "1",
         "episodes": [
           {
             "name": "第0集",
-            "url": "https://play.ly166.com:65/videos/20261205/6b139422fc0502073570ed27/e8549d/index.m3u8"
+            "url": "https://hd.kuktxu.com/play/eZ6m8Mve/index.m3u8"
           }
         ]
       },
@@ -244,22 +324,22 @@
         "episodes": [
           {
             "name": "第0集",
-            "url": "https://hd.kuktxu.com/play/dJ6EoLgd/index.m3u8"
+            "url": "https://play.dyttzyv.com/20261217/37032_6109e720/index.m3u8"
           }
         ]
       }
     ],
-    "url": "https://au325.com/Movie/dzp/liedufengbao2/"
+    "url": "https://au325.com/Movie/xjp/youyigezainanjijiaqi/"
   },
   {
-    "title": "《深渊之上2026 / Above the Below》",
+    "title": "《人生来点甜 / Give Me Some Sugah》",
     "sources": [
       {
         "line": "1",
         "episodes": [
           {
             "name": "第0集",
-            "url": "https://hd.kuktxu.com/play/bW6W3zga/index.m3u8"
+            "url": "https://bfikuncdn.com/20261216/vDB5TEvv/index.m3u8"
           }
         ]
       },
@@ -268,22 +348,22 @@
         "episodes": [
           {
             "name": "第0集",
-            "url": "https://vod.ffzy-plays50.com/20261206/76637_a3b411ca/index.m3u8"
+            "url": "https://hd.kuktxu.com/play/aKr58kxe/index.m3u8"
           }
         ]
       }
     ],
-    "url": "https://au325.com/Movie/khp/shenyuanzhishang2026/"
+    "url": "https://au325.com/Movie/jqp/renshenglaidiantian/"
   },
   {
-    "title": "《暴力之夜 / Violent Night》",
+    "title": "《教友不欢聚 / Os Crentes》",
     "sources": [
       {
         "line": "1",
         "episodes": [
           {
             "name": "第0集",
-            "url": "https://play.ly166.com:65/videos/20250122/6790fbee1353f55eafa5694b/749e61/index.m3u8"
+            "url": "https://hd.kuktxu.com/play/epYXk91a/index.m3u8"
           }
         ]
       },
@@ -292,59 +372,11 @@
         "episodes": [
           {
             "name": "第0集",
-            "url": "https://hd.kuktxu.com/play/rb2GgNvd/index.m3u8"
+            "url": "https://play.dyttzyv.com/20261217/37034_bb9b2697/index.m3u8"
           }
         ]
       }
     ],
-    "url": "https://au325.com/Movie/xjp/baolizhiye/"
-  },
-  {
-    "title": "《暴力之夜2 / Violent Night 2》",
-    "sources": [
-      {
-        "line": "1",
-        "episodes": [
-          {
-            "name": "第0集",
-            "url": "https://hd.kuktxu.com/play/eERK3gma/index.m3u8"
-          }
-        ]
-      },
-      {
-        "line": "0",
-        "episodes": [
-          {
-            "name": "第0集",
-            "url": "https://vip.ffzy-play9.com/20261206/54267_8cca6e1f/index.m3u8"
-          }
-        ]
-      }
-    ],
-    "url": "https://au325.com/Movie/xjp/baolizhiye2/"
-  },
-  {
-    "title": "《目击者约瑟芬 / Josephine》",
-    "sources": [
-      {
-        "line": "1",
-        "episodes": [
-          {
-            "name": "第0集",
-            "url": "https://hd.kuktxu.com/play/egJ7m4jd/index.m3u8"
-          }
-        ]
-      },
-      {
-        "line": "0",
-        "episodes": [
-          {
-            "name": "第0集",
-            "url": "https://vip.dytt-network.com/20261206/43479_d41e2a72/index.m3u8"
-          }
-        ]
-      }
-    ],
-    "url": "https://au325.com/Movie/jqp/mujizheyuesefen/"
+    "url": "https://au325.com/Movie/xjp/jiaoyoubuhuanju/"
   }
 ]
