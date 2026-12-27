@@ -1,6 +1,6 @@
 [
   {
-    "title": "《一千零一夜1990 / Les 1001 nuits》",
+    "title": "《一千零一夜1990》",
     "sources": [
       {
         "line": "0",
@@ -15,7 +15,7 @@
     "url": "https://au325.com/Movie/xjp/yiqianlingyiye1990/"
   },
   {
-    "title": "《犯罪都市4 / 범죄도시4》",
+    "title": "《犯罪都市4》",
     "sources": [
       {
         "line": "1",
@@ -39,7 +39,7 @@
     "url": "https://au325.com/Movie/dzp/fanzuidushi4/"
   },
   {
-    "title": "《犯罪都市3 / 범죄도시3》",
+    "title": "《犯罪都市3》",
     "sources": [
       {
         "line": "1",
@@ -63,7 +63,7 @@
     "url": "https://au325.com/Movie/dzp/fanzuidushi3/"
   },
   {
-    "title": "《犯罪都市2 / 범죄도시2》",
+    "title": "《犯罪都市2》",
     "sources": [
       {
         "line": "1",
@@ -87,7 +87,7 @@
     "url": "https://au325.com/Movie/dzp/fanzuidushi2/"
   },
   {
-    "title": "《犯罪都市1 / 범죄도시》",
+    "title": "《犯罪都市1》",
     "sources": [
       {
         "line": "1",
@@ -111,7 +111,7 @@
     "url": "https://au325.com/Movie/dzp/fanzuidushi1/"
   },
   {
-    "title": "《杀手们2024 / 더 킬러스》",
+    "title": "《杀手们2024》",
     "sources": [
       {
         "line": "0",
@@ -135,7 +135,7 @@
     "url": "https://au325.com/Movie/jqp/shashoumen2024/"
   },
   {
-    "title": "《幽冥部队 / Shadow Force》",
+    "title": "《幽冥部队》",
     "sources": [
       {
         "line": "0",
@@ -183,7 +183,7 @@
     "url": "https://au325.com/Movie/dzp/futangdaohuo2025/"
   },
   {
-    "title": "《希望2026 / HOPE》",
+    "title": "《希望2026》",
     "sources": [
       {
         "line": "0",
@@ -207,7 +207,7 @@
     "url": "https://au325.com/Movie/khp/xiwang2026/"
   },
   {
-    "title": "《血爱杀手 / เลือดรักนักฆ่า》",
+    "title": "《血爱杀手》",
     "sources": [
       {
         "line": "0",
@@ -231,7 +231,7 @@
     "url": "https://au325.com/Movie/dzp/xueaishashou/"
   },
   {
-    "title": "《生活多美好 / It's a Wonderful Life》",
+    "title": "《生活多美好》",
     "sources": [
       {
         "line": "1",
@@ -255,23 +255,23 @@
     "url": "https://au325.com/Movie/aqp/shenghuoduomeihao/"
   },
   {
-    "title": "《吉米2026 / Jimmy》",
+    "title": "《吉米2026》",
     "sources": [
-      {
-        "line": "1",
-        "episodes": [
-          {
-            "name": "第0集",
-            "url": "https://bfikuncdn.com/20261223/UBCxjUhn/index.m3u8"
-          }
-        ]
-      },
       {
         "line": "0",
         "episodes": [
           {
             "name": "第0集",
             "url": "https://hd.kuktxu.com/play/e0RXDZvb/index.m3u8"
+          }
+        ]
+      },
+      {
+        "line": "1",
+        "episodes": [
+          {
+            "name": "第0集",
+            "url": "https://bfikuncdn.com/20261223/UBCxjUhn/index.m3u8"
           }
         ]
       }
@@ -294,17 +294,8 @@
     "url": "https://au325.com/Movie/xjp/xiangfengyiyangziyou/"
   },
   {
-    "title": "《克里夫·布斯的惊险再冒险 / The Further Mis-Adventures of Cliff Booth》",
+    "title": "《克里夫·布斯的惊险再冒险》",
     "sources": [
-      {
-        "line": "1",
-        "episodes": [
-          {
-            "name": "第0集",
-            "url": "https://bfikuncdn.com/20261223/RNlvu3X9/index.m3u8"
-          }
-        ]
-      },
       {
         "line": "0",
         "episodes": [
@@ -313,12 +304,21 @@
             "url": "https://hd.kuktxu.com/play/eZ6mXPJe/index.m3u8"
           }
         ]
+      },
+      {
+        "line": "1",
+        "episodes": [
+          {
+            "name": "第0集",
+            "url": "https://bfikuncdn.com/20261223/RNlvu3X9/index.m3u8"
+          }
+        ]
       }
     ],
     "url": "https://au325.com/Movie/xjp/kelifubusidejingxianzaimaoxian/"
   },
   {
-    "title": "《撕皮杀人狂 / The Skin Crawler Murders》",
+    "title": "《撕皮杀人狂》",
     "sources": [
       {
         "line": "0",
@@ -333,7 +333,7 @@
     "url": "https://au325.com/Movie/kbp/sipisharenkuang/"
   },
   {
-    "title": "《春痕欲裂 / Warak》",
+    "title": "《春痕欲裂》",
     "sources": [
       {
         "line": "1",
@@ -357,7 +357,7 @@
     "url": "https://au325.com/Movie/jqp/chunhenyulie/"
   },
   {
-    "title": "《彼此的日夜 / 낮과 밤은 서로에게》",
+    "title": "《彼此的日夜》",
     "sources": [
       {
         "line": "0",
@@ -372,7 +372,7 @@
     "url": "https://au325.com/Movie/aqp/bicideriye/"
   },
   {
-    "title": "《性伴侣的品格 终恋 / セフレの品格 終恋》",
+    "title": "《性伴侣的品格 终恋》",
     "sources": [
       {
         "line": "0",
@@ -387,7 +387,7 @@
     "url": "https://au325.com/Movie/aqp/xingbanlvdepingezhonglian/"
   },
   {
-    "title": "《性伴侣的品格 恸哭 / セフレの品格 慟哭》",
+    "title": "《性伴侣的品格 恸哭》",
     "sources": [
       {
         "line": "0",
