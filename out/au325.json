@@ -1,5 +1,194 @@
 [
   {
+    "title": "《啦啦队血案 / Cheer Bloody Murder》",
+    "sources": [
+      {
+        "line": "1",
+        "episodes": [
+          {
+            "name": "第0集",
+            "url": "https://hd.kuktxu.com/play/aAD9gKpe/index.m3u8"
+          }
+        ]
+      },
+      {
+        "line": "0",
+        "episodes": [
+          {
+            "name": "第0集",
+            "url": "https://vip.dytt-see.com/20261228/49336_f8df1051/index.m3u8"
+          }
+        ]
+      }
+    ],
+    "url": "https://au325.com/Movie/kbp/laladuixuean/"
+  },
+  {
+    "title": "《转轮手枪 / Revolver》",
+    "sources": [
+      {
+        "line": "0",
+        "episodes": [
+          {
+            "name": "第0集",
+            "url": "https://svip.xgplay20.com/2026-12-27/61562_sf9rlILwStMdCOXt3R/index.m3u8"
+          }
+        ]
+      },
+      {
+        "line": "1",
+        "episodes": [
+          {
+            "name": "第0集",
+            "url": "https://hd.kuktxu.com/play/vbmZOkpd/index.m3u8"
+          }
+        ]
+      }
+    ],
+    "url": "https://au325.com/Movie/dzp/zhuanlunshouqiang/"
+  },
+  {
+    "title": "《狼人魔咒 / Werwulf》",
+    "sources": [
+      {
+        "line": "1",
+        "episodes": [
+          {
+            "name": "第0集",
+            "url": "https://hd.kuktxu.com/play/eXDklEWe/index.m3u8"
+          }
+        ]
+      },
+      {
+        "line": "0",
+        "episodes": [
+          {
+            "name": "第0集",
+            "url": "https://vip.dytt-see.com/20261228/49383_c224804e/index.m3u8"
+          }
+        ]
+      }
+    ],
+    "url": "https://au325.com/Movie/kbp/langrenmozhou/"
+  },
+  {
+    "title": "《我来自北京之我爸是警察》",
+    "sources": [
+      {
+        "line": "0",
+        "episodes": [
+          {
+            "name": "第0集",
+            "url": "https://vip.dytt-see.com/20261225/49290_d3b5cb5d/index.m3u8"
+          }
+        ]
+      }
+    ],
+    "url": "https://au325.com/Movie/jqp/wolaizibeijingzhiwobashijingcha/"
+  },
+  {
+    "title": "《最高赌注 / The Highest Stakes》",
+    "sources": [
+      {
+        "line": "0",
+        "episodes": [
+          {
+            "name": "第0集",
+            "url": "https://play.dyttzyv.com/20261226/37822_8c10f492/index.m3u8"
+          }
+        ]
+      }
+    ],
+    "url": "https://au325.com/Movie/jsp/zuigaoduzhu/"
+  },
+  {
+    "title": "《米诺陶 / Minotaure》",
+    "sources": [
+      {
+        "line": "0",
+        "episodes": [
+          {
+            "name": "第0集",
+            "url": "https://svip.xgplay20.com/2026-12-25/60786_9Iyw-24M6Sodv7je1o/index.m3u8"
+          }
+        ]
+      },
+      {
+        "line": "1",
+        "episodes": [
+          {
+            "name": "第0集",
+            "url": "https://play.modujx17.com/20261225/AsLHWteU/index.m3u8"
+          }
+        ]
+      }
+    ],
+    "url": "https://au325.com/Movie/jsp/minuotao/"
+  },
+  {
+    "title": "《跨界任务2 / 크로스2》",
+    "sources": [
+      {
+        "line": "0",
+        "episodes": [
+          {
+            "name": "第0集",
+            "url": "https://xgplay20.dibgrt.com/2026-12-25/60796_PzUcd_9ISRK9UukXxi/index.m3u8"
+          }
+        ]
+      },
+      {
+        "line": "1",
+        "episodes": [
+          {
+            "name": "第0集",
+            "url": "https://hd.kuktxu.com/play/erkM69Ba/index.m3u8"
+          }
+        ]
+      }
+    ],
+    "url": "https://au325.com/Movie/xjp/kuajierenwu2/"
+  },
+  {
+    "title": "《天堂岛之外2026圣诞特别集 / Beyond Paradise Christmas Special 2026》",
+    "sources": [
+      {
+        "line": "0",
+        "episodes": [
+          {
+            "name": "第0集",
+            "url": "https://hd.kuktxu.com/play/en5NlXWd/index.m3u8"
+          }
+        ]
+      }
+    ],
+    "url": "https://au325.com/Movie/jqp/tiantangdaozhiwai2026shengdantebieji/"
+  },
+  {
+    "title": "《黑暗伊甸园 / Eden》",
+    "sources": [
+      {
+        "line": "0",
+        "episodes": [
+          {
+            "name": "第0集",
+            "url": "https://svip.xgplay20.com/2026-12-28/61673_WgPVJI3Dwjzh_8CIjE/index.m3u8"
+          }
+        ]
+      },
+      {
+        "line": "1",
+        "episodes": [
+          {
+            "name": "第0集",
+            "url": "https://hd.kuktxu.com/play/xe7xR71a/index.m3u8"
+          }
+        ]
+      }
+    ],
+    "url": "https://au325.com/Movie/jqp/heianyidianyuan/"
+  },
+  {
     "title": "《犯罪现场清理员在意大利 / The Cleaner In Italy》",
     "sources": [
       {
@@ -147,284 +336,5 @@
       }
     ],
     "url": "https://au325.com/Movie/jsp/yuzhongshi/"
-  },
-  {
-    "title": "《不完整的我们 / Adhure Hum Adhure Tum》",
-    "sources": [
-      {
-        "line": "0",
-        "episodes": [
-          {
-            "name": "第0集",
-            "url": "https://svip.xgplay17.com/2026-12-25/53173_jp_5aI2AdmYmz9Ltyq/index.m3u8"
-          }
-        ]
-      },
-      {
-        "line": "1",
-        "episodes": [
-          {
-            "name": "第0集",
-            "url": "https://hd.kuktxu.com/play/b2k1XQKd/index.m3u8"
-          }
-        ]
-      }
-    ],
-    "url": "https://au325.com/Movie/aqp/buwanzhengdewomen/"
-  },
-  {
-    "title": "《复仇大计 / Zemsta》",
-    "sources": [
-      {
-        "line": "0",
-        "episodes": [
-          {
-            "name": "第0集",
-            "url": "https://svip.xgplay17.com/2026-12-24/52986_Yxdt7OTlNtIwbAiwz8/index.m3u8"
-          }
-        ]
-      },
-      {
-        "line": "1",
-        "episodes": [
-          {
-            "name": "第0集",
-            "url": "https://hd.kuktxu.com/play/dwpRgowe/index.m3u8"
-          }
-        ]
-      }
-    ],
-    "url": "https://au325.com/Movie/xjp/fuchoudaji/"
-  },
-  {
-    "title": "《人间蒸发2026》",
-    "sources": [
-      {
-        "line": "0",
-        "episodes": [
-          {
-            "name": "第0集",
-            "url": "https://svip.xgplay17.com/2026-12-22/52764_VH0J3LCGeT4dhSoqWV/index.m3u8"
-          }
-        ]
-      },
-      {
-        "line": "1",
-        "episodes": [
-          {
-            "name": "第0集",
-            "url": "https://hd.kuktxu.com/play/elYM6D5a/index.m3u8"
-          }
-        ]
-      }
-    ],
-    "url": "https://au325.com/Movie/jqp/renjianzhengfa2026/"
-  },
-  {
-    "title": "《像风一样自由》",
-    "sources": [
-      {
-        "line": "1",
-        "episodes": [
-          {
-            "name": "第0集",
-            "url": "https://svip.xgplay20.com/2026-12-23/59845_43-O6ShEuzIDdnD6Zk/index.m3u8"
-          }
-        ]
-      },
-      {
-        "line": "0",
-        "episodes": [
-          {
-            "name": "第0集",
-            "url": "https://hd.kuktxu.com/play/aQW5KKld/index.m3u8"
-          }
-        ]
-      }
-    ],
-    "url": "https://au325.com/Movie/xjp/xiangfengyiyangziyou/"
-  },
-  {
-    "title": "《克里夫·布斯的惊险再冒险 / The Further Mis-Adventures of Cliff Booth》",
-    "sources": [
-      {
-        "line": "1",
-        "episodes": [
-          {
-            "name": "第0集",
-            "url": "https://svip.xgplay20.com/2026-12-23/59846_VH1t_Iza5GYm_nHhOY/index.m3u8"
-          }
-        ]
-      },
-      {
-        "line": "0",
-        "episodes": [
-          {
-            "name": "第0集",
-            "url": "https://hd.kuktxu.com/play/eZ6mXPJe/index.m3u8"
-          }
-        ]
-      }
-    ],
-    "url": "https://au325.com/Movie/xjp/kelifubusidejingxianzaimaoxian/"
-  },
-  {
-    "title": "《一千零一夜1990》",
-    "sources": [
-      {
-        "line": "0",
-        "episodes": [
-          {
-            "name": "第0集",
-            "url": "https://vip.dytt-network.com/20261224/43817_e86a584c/index.m3u8"
-          }
-        ]
-      }
-    ],
-    "url": "https://au325.com/Movie/xjp/yiqianlingyiye1990/"
-  },
-  {
-    "title": "《犯罪都市4》",
-    "sources": [
-      {
-        "line": "1",
-        "episodes": [
-          {
-            "name": "第0集",
-            "url": "https://xgplay15.dibgrt.com/2025-05-21/25515_5EguzkcDjvITnuIgSb/index.m3u8"
-          }
-        ]
-      },
-      {
-        "line": "0",
-        "episodes": [
-          {
-            "name": "第0集",
-            "url": "https://hd.kuktxu.com/play/BeXWg5Vd/index.m3u8"
-          }
-        ]
-      }
-    ],
-    "url": "https://au325.com/Movie/dzp/fanzuidushi4/"
-  },
-  {
-    "title": "《犯罪都市3》",
-    "sources": [
-      {
-        "line": "1",
-        "episodes": [
-          {
-            "name": "第0集",
-            "url": "https://xgplay15.dibgrt.com/2025-05-21/25512_gBQEFr1k_j0c351aFP/index.m3u8"
-          }
-        ]
-      },
-      {
-        "line": "0",
-        "episodes": [
-          {
-            "name": "第0集",
-            "url": "https://hd.kuktxu.com/play/PdyNNYze/index.m3u8"
-          }
-        ]
-      }
-    ],
-    "url": "https://au325.com/Movie/dzp/fanzuidushi3/"
-  },
-  {
-    "title": "《犯罪都市2》",
-    "sources": [
-      {
-        "line": "1",
-        "episodes": [
-          {
-            "name": "第0集",
-            "url": "https://xgplay15.dibgrt.com/2025-05-21/25511_TbhNWcH_YESrZILz85/index.m3u8"
-          }
-        ]
-      },
-      {
-        "line": "0",
-        "episodes": [
-          {
-            "name": "第0集",
-            "url": "https://hd.kuktxu.com/play/mepAAMXa/index.m3u8"
-          }
-        ]
-      }
-    ],
-    "url": "https://au325.com/Movie/dzp/fanzuidushi2/"
-  },
-  {
-    "title": "《犯罪都市1》",
-    "sources": [
-      {
-        "line": "1",
-        "episodes": [
-          {
-            "name": "第0集",
-            "url": "https://xgplay15.dibgrt.com/2025-05-21/25513_tfZEcSQi1D0PrAfdCz/index.m3u8"
-          }
-        ]
-      },
-      {
-        "line": "0",
-        "episodes": [
-          {
-            "name": "第0集",
-            "url": "https://hd.kuktxu.com/play/lejrrDYe/index.m3u8"
-          }
-        ]
-      }
-    ],
-    "url": "https://au325.com/Movie/dzp/fanzuidushi1/"
-  },
-  {
-    "title": "《杀手们2024》",
-    "sources": [
-      {
-        "line": "0",
-        "episodes": [
-          {
-            "name": "第0集",
-            "url": "https://svip20.dibgrt.com/2026-10-26/51095_wcRjG3jKcONhBMRsg5/index.m3u8"
-          }
-        ]
-      },
-      {
-        "line": "1",
-        "episodes": [
-          {
-            "name": "第0集",
-            "url": "https://hd.kuktxu.com/play/mepyDopa/index.m3u8"
-          }
-        ]
-      }
-    ],
-    "url": "https://au325.com/Movie/jqp/shashoumen2024/"
-  },
-  {
-    "title": "《幽冥部队》",
-    "sources": [
-      {
-        "line": "0",
-        "episodes": [
-          {
-            "name": "第0集",
-            "url": "https://xgplay17.dibgrt.com/2025-06-20/1071_KUb2rKAx1_x8iflpDQ/index.m3u8"
-          }
-        ]
-      },
-      {
-        "line": "1",
-        "episodes": [
-          {
-            "name": "第0集",
-            "url": "https://hd.kuktxu.com/play/e1w1kXVb/index.m3u8"
-          }
-        ]
-      }
-    ],
-    "url": "https://au325.com/Movie/dzp/youmingbudui/"
   }
 ]
