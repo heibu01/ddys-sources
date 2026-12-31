@@ -33,6 +33,15 @@
     "title": "《阿拉莫之战 / The Alamo》",
     "sources": [
       {
+        "line": "1",
+        "episodes": [
+          {
+            "name": "第0集",
+            "url": "https://vod.ffzy-plays50.com/20261229/77617_e05ef70d/index.m3u8"
+          }
+        ]
+      },
+      {
         "line": "0",
         "episodes": [
           {
